@@ -1,0 +1,17 @@
+# Logs
+Logs
+*.logs
+
+#Node Modules
+frontend/node_modules
+backend/node_modules
+
+#Environment variables
+frontend/.env
+backend/.env
+
+# Root dependencies & env
+node_modules/
+*.log
+.env
+.env.*
